@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+.main-app{
+ width: 100%  ;
+ min-height: 100vh;
+background-color: rgba(128, 128, 128, 0.305);
+padding: 32px 16px;
+}
+
+.todo-container{
+  width: 80%;
+  background:white;
+  margin-inline: auto;
+  margin-block: 70px;
+  padding: 32px 16px;
+  border-radius: 8px;
+  min-height: 50vh;
+}
+
+.heading{
+  width: 100%;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  padding: 24px 12px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 3px 2px gray;
+  text-transform: uppercase;
+}
+
+.heading:hover{
+  cursor: pointer;
+}
+
+.search-box-container{
+  width: 100%;
+  display: flex;
+  align-self: center;
+  padding: 24px 12px;
+}
+
+.search-box{
+  margin-inline: auto;
+  width: 80%;
+  padding: 12px 8px;
+  font-size: 18px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+}
+
+.searchinput{
+  width: 75% ;
+  outline: none;
+}
+.addbtn{
+  width: 20% ;
+  outline: none;
+}
+
+.searchinput input{
+  width: 100% ;
+  padding: 8px 12px;
+  font-size: 24px;
+  border: 0.5px solid black;
+  outline: none;
+  border-right: none;
+  border-radius: 8px;
+  border-bottom-right-radius: 0px;
+  border-top-right-radius: 0px;
+
+}
+
+.addbtn button{
+  width: 100% ;
+  padding: 8px 12px;
+  font-size: 24px;
+  border: 0.5px solid black;
+  outline: none;
+  cursor: pointer;
+  background-color: rgba(2, 106, 251, 0.924);
+  color: white;
+  font-weight: bolder;
+  text-transform: uppercase;
+  border-left: none;
+  border-radius: 8px;
+  border-bottom-left-radius: 0px;
+  border-top-left-radius: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px ;
+ 
+}
+
+
+
+
+
+.addbtn button:hover{
+cursor: pointer; 
+}
+
+
+.todo-list-container{
+  margin-inline: auto;
+  width: 80%;
+  padding: 12px 8px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+}
+
+.todo-item{
+  width: 95%;
+  padding: 16px 32px;
+  background: rgba(236, 236, 236, 0.9);
+  border-radius: 8px;
+  font-size: larger;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  color: rgb(88, 87, 87);
+}
+
+.todo-item:hover{
+  background: rgba(216, 216, 216, 0.9);
+  cursor: pointer;
+}
+.todo-item .index{
+  width: 10%;
+  height: 100%;
+ 
+  padding: 6px 12px;
+}
+
+.todo-item .content{
+  width: 65%;
+  height: 100%;
+  text-transform: capitalize;
+  padding: 6px 12px;
+}
+
+.actions svg{
+  display: inline-block;
+  font-size: 28px;
+}
+.todo-item .actions{
+  width: 20%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 6px 12px;  
+  
+}
+.todo-item .actions:hover{
+  cursor: pointer;
+  
+}
+.check{
+  color: green;
+  transition: all 0.2s ease-in-out;
+}
+.check:hover{
+  transform: scale(1.2);
+  
+}
+.delete{
+  color: red;
+  transition: all 0.5s ease-in-out;
+}
+
+.delete:hover{
+transform: scale(1.2);
+  
+}
+
+.date-and-time{
+    margin-inline: auto;
+  width: 50%;
+  padding: 24px 12px;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.date-and-time svg{
+   display: inline-block;
+   font-size: 32px;
+   font-weight: 900;
+}
+
+.date-and-time .date{
+  width: 45%;
+    padding: 12px 6px;
+
+  display: flex;
+  font-size: 28px;
+  font-weight: 900;
+  justify-content: space-around;
+  align-items: center;
+
+}
+
+.date-and-time .time{
+   width: 45%;
+    padding: 12px 6px;
+
+    display: flex;
+  justify-content: space-around;
+  align-items: center; 
+   font-size: 28px;
+  font-weight: 900;
+
+}
