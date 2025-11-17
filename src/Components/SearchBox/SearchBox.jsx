@@ -17,7 +17,8 @@ const SearchBox = ({ todos, setTodos }) => {
       } else {
         const todoItem = {
             id : Math.round((Math.random() * 1000 ))  + 1 ,
-            todo : addInput
+            todo : addInput ,
+            status: false 
         }
         setTodos((todos)=>[todoItem,...todos]);
       }
