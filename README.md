@@ -13,7 +13,7 @@ A clean and responsive Todo List Application built using **React v19** and **Vit
 
 ## 📸 Screenshot
 
-![Todo App Screenshot](./assets/todo-screenshot.png)
+![Todo App Screenshot](https://github.com/Abhikanade17112002/React-v-19-TODO-APP/blob/main/public/screenshots/Todo%20App.png)
 
 > **Note:** Add your screenshot image to `./assets/todo-screenshot.png` in your repository
 
