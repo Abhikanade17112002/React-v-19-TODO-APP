@@ -1,16 +1,146 @@
-# React + Vite
+# React v19 TODO App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Netlify](https://img.shields.io/badge/Netlify-Deployed-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://abhishek-kanade-react-todos.netlify.app)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-Currently, two official plugins are available:
+A clean and responsive Todo List Application built using **React v19** and **Vite**, featuring real-time date & time display, task management, and smooth UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Live Demo
 
-## React Compiler
+👉 **[https://abhishek-kanade-react-todos.netlify.app](https://abhishek-kanade-react-todos.netlify.app)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Screenshot
 
-## Expanding the ESLint configuration
+![Todo App Screenshot](./assets/todo-screenshot.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+> **Note:** Add your screenshot image to `./assets/todo-screenshot.png` in your repository
+
+## 🚀 Features
+
+* ✔️ Add new todos
+* ✔️ Mark tasks as completed
+* ✔️ Undo completed tasks
+* ✔️ Delete tasks
+* ✔️ Clear all tasks
+* ✔️ Real-time Date and Time (auto-updates)
+* ✔️ Beautiful icons (React Icons)
+* ✔️ Fully responsive layout
+* ✔️ Clean & simple UI
+
+## 🧰 Tech Stack
+
+* **React 19** - Latest React version with improved features
+* **Vite** - Lightning-fast build tool
+* **JavaScript (ES6+)** - Modern JavaScript features
+* **CSS3** - Custom styling
+* **React Icons** - Beautiful icon library
+* **Netlify** - Deployment platform
+
+## 📁 Project Structure
+
+```
+React-v-19-TODO-APP/
+│
+├─ public/
+├─ src/
+│  ├─ components/
+│  │   ├─ Todo.jsx
+│  │   ├─ TodoItem.jsx
+│  │   ├─ DateAndTime.jsx
+│  │   └─ ...
+│  ├─ App.jsx
+│  ├─ main.jsx
+│  └─ styles/
+│      └─ todo.css
+│
+├─ package.json
+├─ vite.config.js
+└─ README.md
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Abhikanade17112002/React-v-19-TODO-APP.git
+cd React-v-19-TODO-APP
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start development server
+
+```bash
+npm run dev
+```
+
+### 4. Visit
+
+```
+http://localhost:5173
+```
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+The build output will be in the `dist/` folder.
+
+## 🔥 How It Works
+
+* **Enter text** → Click `ADD` button
+* **Click green check** ✅ → Mark task as completed
+* **Click red cross** ❌ → Delete task
+* **Click CLEAR ALL** → Removes all tasks
+* **Date & Time** auto-updates every second using `setInterval()` inside `useEffect`
+
+## 💡 Future Enhancements
+
+- [ ] LocalStorage persistence
+- [ ] Dark mode toggle
+- [ ] Filters: All / Active / Completed
+- [ ] Drag & Drop (React-Beautiful-DND)
+- [ ] Backend Integration (Node.js + MongoDB)
+- [ ] Task editing functionality
+- [ ] Task categories/tags
+- [ ] Export/Import tasks
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is [MIT](LICENSE) licensed.
+
+## 👨‍💻 Author
+
+**Abhishek Rangnath Kanade**  
+MERN Stack Developer | Pune, India
+
+- GitHub: [@Abhikanade17112002](https://github.com/Abhikanade17112002)
+- LinkedIn: [Connect with me](https://linkedin.com/in/your-profile)
+- Portfolio: [Your Portfolio](https://your-portfolio.com)
+
+## ⭐ Show your support
+
+Give a ⭐️ if this project helped you!
+
+---
+
+Made with ❤️ by Abhishek Kanade
