@@ -1,18 +1,24 @@
 import React from 'react'
 import TodoItem from '../TodoItem/TodoItem'
+import { useDispatch } from 'react-redux'
 
-const TodoList = ({todos,setTodos}) => {
+const TodoList = ({todos}) => {
 
-  const handleClearTodoList = (event) =>{
-    setTodos( [] ) ;
+  const dispatch = useDispatch() ;
+
+  const handleClearTodoList = () =>{
+    dispatch({
+      type:"task/clear"
+    })
     alert("Cleared Todo List") ;
   }
+
     
   return (
     <div className='todo-list-container' >
       
         {
-            todos && todos.map( (todo,index)=> <TodoItem  key={todo.id} item={todo} index={index} setTodos={setTodos} />)
+            todos && todos.map( (todo,index)=> <TodoItem  key={todo.id} item={todo} index={index}  />)
         }
         <div className="clear-all-btn-container">
           {

@@ -1,7 +1,9 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { IoMdAdd } from "react-icons/io";
-const SearchBox = ({ todos, setTodos }) => {
+import { useDispatch } from "react-redux";
+const SearchBox = ({ todos }) => {
   const [addInput, setAddInputValue] = useState("");
+  const dispatch = useDispatch();
 
   const handleAddInputChange = (e) => {
     setAddInputValue(e.target.value);
@@ -16,17 +18,27 @@ const SearchBox = ({ todos, setTodos }) => {
         alert("This todo item already exists.");
       } else {
         const todoItem = {
-            id : Math.round((Math.random() * 1000 ))  + 1 ,
-            todo : addInput ,
-            status: false 
-        }
-        setTodos((todos)=>[todoItem,...todos]);
+          taskId: Math.round(Math.random() * 1000) + 1,
+          taskContent: addInput,
+          taskStatus: false,
+        };
+        console.log(dispatch);
+
+        dispatch({
+          type: "task/add",
+          payload: todoItem,
+        });
       }
       setAddInputValue("");
     } else {
       alert("Please enter a valid todo item.");
     }
   };
+
+  useEffect(()=>{
+    localStorage.setItem("TODOTASKS",JSON.stringify(todos));
+  },[todos])
+
   return (
     <div className="search-box-container">
       <div className="search-box">
