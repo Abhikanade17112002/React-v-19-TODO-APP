@@ -3,26 +3,21 @@ import { FaCheckDouble } from "react-icons/fa";
 import { MdDeleteForever } from "react-icons/md";
 import { ImCross } from "react-icons/im";
 import { useDispatch } from "react-redux";
+import { deleteTodo, toggleTodo } from "../../store/Slices/TodoSlice";
 const TodoItem = ({ item, index }) => {
   const dispatch = useDispatch() ;
   const handleDeleteIndividualToItem = (event, todoId) => {
     
     console.log("Todo ID ==> " + todoId);
 
-    dispatch({
-      type: "task/delete",
-      payload: {
-        taskId: todoId,
-      },
-    });
+    dispatch(deleteTodo({
+      taskId:todoId
+    }));
   };
   const handleTodoCompleteStatus = (event, todoId) => {
-    dispatch({
-      type: "task/toggle",
-      payload: {
-        taskId: todoId,
-      },
-    });
+    dispatch(toggleTodo({
+      taskId:todoId
+    }));
   };
   return (
     <div className="todo-item">

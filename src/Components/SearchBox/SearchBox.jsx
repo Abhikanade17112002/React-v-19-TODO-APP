@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { IoMdAdd } from "react-icons/io";
 import { useDispatch } from "react-redux";
+import { addTodo } from "../../store/Slices/TodoSlice";
 const SearchBox = ({ todos }) => {
   const [addInput, setAddInputValue] = useState("");
   const dispatch = useDispatch();
@@ -24,10 +25,7 @@ const SearchBox = ({ todos }) => {
         };
         console.log(dispatch);
 
-        dispatch({
-          type: "task/add",
-          payload: todoItem,
-        });
+        dispatch(addTodo(todoItem));
       }
       setAddInputValue("");
     } else {

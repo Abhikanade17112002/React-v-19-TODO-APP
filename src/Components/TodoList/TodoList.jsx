@@ -1,15 +1,14 @@
 import React from 'react'
 import TodoItem from '../TodoItem/TodoItem'
 import { useDispatch } from 'react-redux'
+import { clearTodo } from '../../store/Slices/TodoSlice';
 
 const TodoList = ({todos}) => {
 
   const dispatch = useDispatch() ;
 
   const handleClearTodoList = () =>{
-    dispatch({
-      type:"task/clear"
-    })
+    dispatch(clearTodo());
     alert("Cleared Todo List") ;
   }
 

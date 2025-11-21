@@ -13,7 +13,7 @@ const Todo = () => {
   // });
   
 
- const todos =  useSelector( state =>  state.tasks ) ; 
+ const todos =  useSelector( state =>  state.todoReducer.tasks ) ; 
 
 
 console.log("Tasks ==> " );
